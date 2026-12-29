@@ -1,0 +1,16 @@
+[package]
+name = "nanopad2-controller"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+midir = "0.11.2"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+wmidi = "4.0.11"
+xilem = "0.5"
+masonry = "0.5"
+tracing = "0.1"
+
+[dev-dependencies]
+masonry = { version = "0.5", features = ["testing"] }
